@@ -18,4 +18,3 @@ sorted_attendees = sorted(attendees)
 print("\nList of unique attendees (alphabetical order):")
 for name in sorted_attendees:
     print(name)
-
